@@ -1,0 +1,28 @@
+{%extends 'base.html'%}
+{%block content%}
+{% load static %}
+
+{%comment%}
+
+<img src="{% static 'image/kn.png'%}">
+
+ {%for x in name %}
+<p>{{x}}</p>
+ {%endfor%} 
+{% if name == 'aLi' %}
+<p>Hello aLi</p>
+{% elif name == 'Bassam' %}
+<p>Welcom Bassam</p>
+{% else %}
+<p>Not Found</p>
+{%endif%} 
+
+
+{%endcomment%}
+
+<h1>{{name|capfirst}}</h1>
+<h3>{{alt}}</h3>
+
+
+
+{%endblock content%}
